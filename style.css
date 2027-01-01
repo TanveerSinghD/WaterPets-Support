@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+:root{color-scheme:light}
+body{margin:0;background:#eef9ff;color:#27445c;font:17px/1.6 -apple-system,'Segoe UI',Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 22px 80px}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+header img{width:48px;height:48px;border-radius:11px;display:block}
+header strong{font-size:19px;color:#0b4f7a}
+header a.home{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+a{color:#0a67a3}a:focus-visible{outline:3px solid #b4551a;outline-offset:3px;border-radius:4px}
+nav a[aria-current]{color:#a34a12}
+h1{color:#0b4f7a;font-size:34px;line-height:1.2;margin:0 0 6px}
+h2{color:#0b4f7a;font-size:20px;line-height:1.3;margin:34px 0 6px}
+p{margin:0 0 12px}.old{color:#52708a}
+footer{margin-top:52px;padding-top:18px;border-top:1px solid #b9dff2;color:#52708a;font-size:14px}
+.art{width:100%;height:auto;border-radius:16px;display:block;margin:0 0 30px}
+.button{display:inline-block;background:#0a67a3;color:#fff;font-weight:600;padding:11px 20px;border-radius:12px;text-decoration:none;margin:4px 0 14px}
